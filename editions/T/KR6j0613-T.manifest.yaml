@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0613/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0613/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說大吉祥陀羅尼經
+  identifiers:
+    krp: KR6j0613
+    cbeta: T21n1381
+    cbeta_old_id: T21n1381
+    authorityid: CA0000605
+    json_key: T1381
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1381.xml
+    old_id: T21n1381
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0613_000-T.yaml, hash: 'sha256:1bed9a41d4312d55e4c72ca525b82dac82e200230ce326c2f8faa62ee82f562b'}
+  - {seq: 1, filename: KR6j0613_001-T.yaml, hash: 'sha256:9615047ed2a559384ec7d568e94843f701ccd598b40458b168a83926249a305c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0613_000-T.markers.yaml, hash: 'sha256:ed38e69a0d37ca55b1edfff34b80a7301f421d5eb1cd0d48922f8886a5bd0c95'}
+  - {seq: 1, role: markers, filename: assets/KR6j0613_001-T.markers.yaml, hash: 'sha256:26594d57f0d3d84a474ebcaf4565cebf17812b6dc28c7e763da5ad07a965868d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0613_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 494
+  label: 佛說大吉祥陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:46c62088bcc0800fb5dfd5f6842aa72bbaeca602e43e7030a067d5f15cd6c708

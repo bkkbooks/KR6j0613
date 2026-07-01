@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0613/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說大吉祥陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1381.xml
+    old_id: T21n1381
+hash: sha256:1bed9a41d4312d55e4c72ca525b82dac82e200230ce326c2f8faa62ee82f562b
