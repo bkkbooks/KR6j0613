@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0613/v1
 canonical_location: https://kanripo.org/bkk/KR6j0613/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說大吉祥陀羅尼經
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0613_000.yaml, hash: 'sha256:1bed9a41d4312d55e4c72ca525b82dac82e200230ce326c2f8faa62ee82f562b'}
-  - {seq: 1, filename: KR6j0613_001.yaml, hash: 'sha256:9615047ed2a559384ec7d568e94843f701ccd598b40458b168a83926249a305c'}
+  - {seq: 1, filename: KR6j0613_001.yaml, hash: 'sha256:823f1991b3d36ef434a7b845c117fbd33b6dd9b87cb53ffaeb4c7eb062112050'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0613_000.markers.yaml, hash: 'sha256:e678c123ce0728f7be37200617d436bac26aefb5400e2fcc07b8b42985f10c91'}
-  - {seq: 1, role: markers, filename: assets/KR6j0613_001.markers.yaml, hash: 'sha256:cbe7b3512de091829cdadca57a08e01acc66a073b0fc01017aec7c1cc31da6d9'}
+  - {seq: 1, role: markers, filename: assets/KR6j0613_001.markers.yaml, hash: 'sha256:b23e4655280e4662d333263e624c034965e31c6ea105ce785b6770f7f3ca35d3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 佛說大吉祥陀羅尼經
   type: juan
   level: 1
-hash: sha256:08c2ea5c641e536da6d9338390a3526a4f0a31f2b620a9026941283244fdccf0
+hash: sha256:cdda27503df3fe468bab802a3980a21e22a44d207080019cbfe2193322ea5f2c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
